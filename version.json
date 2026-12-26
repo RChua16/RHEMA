@@ -1,0 +1,7 @@
+{
+  "versionCode": 17,
+  "versionName": "1.16",
+  "apkUrl": "https://rchua16.github.io/RHEMA/RHEMA.apk.b64.txt",
+  "sha256": "bb58892624651fd6d90471c221e921f464dc1b10a1a0156768a3f2c7de039ad9",
+  "cambios": "Actualización automática: RHEMA revisa sola si hay versión nueva, la descarga y te avisa para instalarla sin perder tus datos. Postales del día con escenas nuevas cada día."
+}
